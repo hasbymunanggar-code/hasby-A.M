@@ -163,14 +163,14 @@ const P=[
 {k:'web',w:1,t:'Web Undangan Arisan Family',c:'Web Development',y:2026,d:'Website undangan digital untuk acara keluarga Aki H. Atma pada 19 Desember 2026, dilengkapi foto keluarga dan informasi acara, diterbitkan lewat GitHub Pages.',l:'https://hasbymunanggar-code.github.io/Acara-keluarga/'},
 {k:'dprd',t:'Magang FASLEG DPRD Kab. Tasikmalaya',c:'Legislasi & Administrasi',y:2025,d:'Staf Fasilitasi Legislasi: membantu administrasi kelembagaan, pengelolaan dokumen, rekapitulasi data rapat, dan kebutuhan teknis persidangan, termasuk Rapat Paripurna.'},
 {k:'notul',t:'Notulensi Rapat',c:'Dokumentasi',y:2025,d:'Menyusun notulensi dan mendokumentasikan jalannya rapat sebagai bagian dari tugas magang di lembaga legislatif.'},
-{k:'speak',w:1,t:'Darul Arqam Dasar PK IMM Hiayam',c:'Public Speaking',y:2026,d:'Tampil berbicara di forum “Membaca Realitas Sosial, Mengawal Perubahan Politik”, 16–18 Oktober 2026, Kantor PDM Kabupaten Tasikmalaya.'}];
+{k:'speak',w:1,t:'Darul Arqam Dasar PK IMM Hisyam',c:'Public Speaking',y:2026,d:'Tampil berbicara di forum “Membaca Realitas Sosial, Mengawal Perubahan Politik”, 16–18 Oktober 2026, Kantor PDM Kabupaten Tasikmalaya.'}];
 const S=[['Professional Skills','Cara kerja yang saya bawa ke setiap tim.',['Teamwork','Communication','Critical Thinking','Problem Solving','Fast Learning & Adaptability']],
 ['Creative Skills','Mengubah ide menjadi konten visual dengan bantuan AI.',['AI-Assisted Design','Ide Konten Visual','Web Undangan Digital']],
 ['Software & Tools','Alat yang saya pakai untuk bekerja.',['Microsoft Word','Microsoft Excel','GitHub Pages','AI Design Tools']],
 ['Technical & Administrative','Dari pengalaman magang di lembaga legislatif.',['Administrasi Perkantoran','Pengarsipan Dokumen','Notulensi Rapat','Rekapitulasi Data']]];
 const E=[['2025','Magang FASLEG, DPRD Kabupaten Tasikmalaya','Staf Fasilitasi Legislasi. Administrasi kelembagaan, pengelolaan dokumen, rekapitulasi data rapat, notulensi, dan dukungan teknis persidangan.'],
 ['2026','Lulus Sarjana Ilmu Politik, Universitas Siliwangi','Meraih gelar S.I.Pol. dengan IPK 3,34 dari 4.00, Class of 2026.'],
-['Okt 2026','Darul Arqam Dasar PK IMM Hiayam','Tampil berbicara di forum “Membaca Realitas Sosial, Mengawal Perubahan Politik”, Kantor PDM Kabupaten Tasikmalaya.'],
+['Okt 2026','Darul Arqam Dasar PK IMM Hisyam','Tampil berbicara di forum “Membaca Realitas Sosial, Mengawal Perubahan Politik”, Kantor PDM Kabupaten Tasikmalaya.'],
 ['Des 2026','Web Undangan Arisan Family','Membuat website undangan digital untuk acara keluarga dan menerbitkannya lewat GitHub Pages.']];
 $('#wk').innerHTML=P.map((p,i)=>`<article class="cd rv${p.w?' w8':''}"><div class="im"><img data-img="${p.k}" alt="${p.t}" loading="lazy"></div><div class="mt"><span>${p.c}</span><span>${p.y}</span></div><h3>${p.t}</h3><p>${p.d}</p><button class="btn" type="button" data-i="${i}">View Project</button></article>`).join('');
 $('#ac').innerHTML=S.map((s,i)=>`<div class="it${i?'':' o'}"><button class="hd" type="button" aria-expanded="${!i}">${s[0]}<small>${s[2].length} skills</small><i></i></button><div class="bd"><div><p>${s[1]}</p><div class="ch">${s[2].map((c,j)=>`<span style="--i:${j}">${c}</span>`).join('')}</div></div></div></div>`).join('');
